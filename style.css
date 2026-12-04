@@ -1,0 +1,171 @@
+
+/* GENERAL DESIGN */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #10101c;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background-color: #191929;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #a78bfa;
+    font-size: 35px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #292943;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+/* SECTIONS */
+section {
+    padding: 35px;
+    margin: 20px;
+}
+
+h2 {
+    color: #a78bfa;
+}
+
+/* BUTTONS */
+button {
+    background-color: #8b5cf6;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6d3fd1;
+}
+
+/* MOVIE CARDS */
+.movie-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.movie-card {
+    background-color: #222238;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.movie-card h3 {
+    color: #c4b5fd;
+}
+
+/* BOOKING FORM */
+form {
+    background-color: #222238;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    box-sizing: border-box;
+    background-color: #151525;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+}
+
+form button {
+    margin-top: 20px;
+}
+
+/* BOOKING TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #222238;
+}
+
+th, td {
+    border: 1px solid #555;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #6d3fd1;
+}
+
+td {
+    color: white;
+}
+
+/* MESSAGE */
+#message {
+    color: #4ade80;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #191929;
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+/* MOBILE DESIGN */
+@media screen and (max-width: 600px) {
+
+    nav a {
+        display: block;
+        margin: 12px;
+    }
+
+    .movie-container {
+        flex-direction: column;
+    }
+
+    .movie-card {
+        width: auto;
+    }
+
+    section {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    table {
+        font-size: 11px;
+    }
+
+}
